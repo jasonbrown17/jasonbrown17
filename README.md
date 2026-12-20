@@ -19,11 +19,10 @@ I have spent twenty-plus years in cybersecurity, moving between hands-on inciden
 ```
  
 ```console
-$ whoami --json | jq .frameworks
+$ whoami --json | jq .certs
 [
-  "PCI DSS",
-  "NIST CSF 2.0",
-  "NIST RMF"
+  "CISSP",
+  "CDPSE"
 ]
 ```
  
