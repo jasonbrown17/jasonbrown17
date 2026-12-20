@@ -1,4 +1,4 @@
-[# Hi, I'm jb 👋
+# Hi, I'm jb 👋
  
 **Security architect. Builder of programs, breaker of lab servers.** Ypsilanti, Michigan.
  
@@ -60,4 +60,3 @@ Small tools, mostly Python.
 - [**Unveiling the NIST Cybersecurity Framework 2.0**](https://www.amazon.com/dp/183546307X)
 - [**Executive's Cybersecurity Program Handbook**](https://www.amazon.com/dp/B0BQN5WR71)
  
-](https://camo.githubusercontent.com/f5254af093667e2ca59f5f9a58ec21d82e4dec65172af24bac9d3e10c76e7f64/68747470733a2f2f6769746875622d726561646d652d73746174732e76657263656c2e6170702f6170693f757365726e616d653d443446692673686f775f69636f6e733d7472756526636f756e745f707269766174653d7472756526686964655f626f726465723d74727565267469746c655f636f6c6f723d3030626662662669636f6e5f636f6c6f723d30306266626626746578745f636f6c6f723d6339643164392662675f636f6c6f723d306431313137)
