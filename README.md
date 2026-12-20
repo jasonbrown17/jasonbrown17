@@ -55,6 +55,11 @@ Small tools, mostly Python.
 - LinkedIn: [jasonbrown17](https://www.linkedin.com/in/jasonbrown17/)
 - A regular speaker on practical security leadership. Featured in Crain's Detroit Business and MiBiz.
  
+## Talks and media
+ 
+- [Experts say anyone can be watching, here's how to protect your home security systems](https://www.youtube.com/watch?v=21ld4WwwY3A), my interview on WXYZ Channel 7 Detroit about the risks of connecting security cameras directly to the internet.
+- [NSTIC Pilot: Michigan Department of Human Services](https://www.youtube.com/watch?v=ecr02wHga1w), presented at the Identity Ecosystem Steering Group's 8th Plenary, April 2014.
+ 
 ## Books
  
 - [**Unveiling the NIST Cybersecurity Framework 2.0**](https://www.amazon.com/dp/183546307X)
