@@ -57,7 +57,11 @@ Small tools, mostly Python.
  
 ## Talks and media
  
+- [From Firefighting to Strategy](https://www.youtube.com/watch?v=v_zGWhgo59E), on the Blue Dragon podcast (Cyber Governance Europe, 2025): my NIST CSF 2.0 book, the Govern function, and moving security from an IT problem to a business strategy.
+- [Cyber Review: Executive's Cybersecurity Program Handbook](https://www.youtube.com/watch?v=mxaP9hKJkHc), a short interview with Cyber Material about my book.
+- [Cybersecurity Hot Seat: Career Path, Part 1](https://www.youtube.com/watch?v=azigh0Hq-_E), a conversation with IGI Cybersecurity about my career path and the soft skills the field needs. There's also a [one-minute clip](https://www.youtube.com/watch?v=6Otyh2741hw).
 - [Experts say anyone can be watching, here's how to protect your home security systems](https://www.youtube.com/watch?v=21ld4WwwY3A), my interview on WXYZ Channel 7 Detroit about the risks of connecting security cameras directly to the internet.
+- [CyberSecurity Education and Certification Opportunities](https://www.youtube.com/watch?v=Tgvd0dgEbxc), a CHECKconf session with Melinda Stanley (KanREN) and Jameka Williams (Merit's CyberRange), from my time at Merit Network.
 - [NSTIC Pilot: Michigan Department of Human Services](https://www.youtube.com/watch?v=ecr02wHga1w), presented at the Identity Ecosystem Steering Group's 8th Plenary, April 2014.
  
 ## Books
