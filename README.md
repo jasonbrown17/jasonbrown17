@@ -4,12 +4,18 @@
  
 I have spent twenty-plus years in cybersecurity, moving between hands-on incident response and the slower work of building programs that last. I like roles with room to build and transform. I write, I speak, and I learn most by taking things apart at home.
  
-```text
-$ whoami
-now         Senior IT Information Security Architect, Gentherm
-certs       CISSP, CDPSE, RHCE background
-degree      MSc, Information Systems Management
-frameworks  PCI DSS, NIST CSF 2.0, NIST RMF
+```json
+{
+  "name": "jb",
+  "role": "Senior IT Information Security Architect",
+  "employer": "Gentherm",
+  "certs": ["CISSP", "CDPSE"],
+  "background": "RHCE",
+  "degree": "MSc, Information Systems Management",
+  "school": "Ferris State University",
+  "shell": "Ubuntu daily driver, Fedora/RHEL when it matters",
+  "frameworks": ["PCI DSS", "NIST CSF 2.0", "NIST RMF"]
+}
 ```
  
 ## What I do
