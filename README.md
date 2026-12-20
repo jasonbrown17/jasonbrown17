@@ -18,6 +18,15 @@ I have spent twenty-plus years in cybersecurity, moving between hands-on inciden
 }
 ```
  
+```console
+$ whoami --json | jq .frameworks
+[
+  "PCI DSS",
+  "NIST CSF 2.0",
+  "NIST RMF"
+]
+```
+ 
 ## What I do
  
 - **Architecture:** Microsoft 365, Entra and hybrid AD, PKI and hardware-backed keys.
